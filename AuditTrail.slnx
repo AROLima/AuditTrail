@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/AuditTrail.Console/AuditTrail.Console.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/AuditTrail.Core/AuditTrail.Core.csproj" />
+    <Project Path="src/AuditTrail.PostgreSql/AuditTrail.PostgreSql.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AuditTrail.Tests/AuditTrail.Tests.csproj" />
+  </Folder>
+</Solution>
